@@ -1,5 +1,3 @@
-<img width="864" height="498" alt="image" src="https://github.com/user-attachments/assets/cc7b3db2-4055-4038-9b4c-172c1c419bf4" /><span id="educations"></span>
-
 # 📖 Educations
 - **2024.09 - Present**, Ph.D. in Instrumentation Science and Technology, Southeast University<br>
   _Nanjing, China, SUPERVISOR: Prof.  Xu Li_<br>
