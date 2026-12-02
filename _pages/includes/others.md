@@ -33,7 +33,7 @@
   <strong>2026.10 - Present</strong>, <strong>Research Intern</strong>,
   <strong>Insta360 Research</strong><br>
   <em>MENTORS: <a href="https://wan-zhaoliang.vercel.app/">Zhaoliang Wan</a> and <a href="https://yanghai-1218.github.io/">Yang Hai</a></em><br>
-  <em>RESEARCH: Robotics Vision-Language-Action (VLA), Closed-Loop Simulation, and Robotics Harness.</em>
+  <em>RESEARCH: World Models and Closed-Loop Simulation.</em>
 </p>
 
 # 👨‍🔧 Academic Services
