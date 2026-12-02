@@ -1,4 +1,4 @@
-<span id="educations"></span>
+<img width="864" height="498" alt="image" src="https://github.com/user-attachments/assets/cc7b3db2-4055-4038-9b4c-172c1c419bf4" /><span id="educations"></span>
 
 # 📖 Educations
 - **2024.09 - Present**, Ph.D. in Instrumentation Science and Technology, Southeast University<br>
@@ -33,7 +33,7 @@
          alt="Insta360 Logo" width="130" align="right">
   </a>
   <strong>2026.10 - Present</strong>, <strong>Research Intern</strong>,
-  <strong>Insta360 Research Institute</strong><br>
+  <strong>Insta360 Research</strong><br>
   <em>MENTORS: <a href="https://wan-zhaoliang.vercel.app/">Zhaoliang Wan</a> and <a href="https://yanghai-1218.github.io/">Yang Hai</a></em><br>
   <em>RESEARCH: Robotics Vision-Language-Action (VLA), Closed-Loop Simulation, and Robotics Harness.</em>
 </p>
@@ -42,6 +42,7 @@
 
 <p><strong>Journal Reviewer</strong><br>
 &bull; IEEE Robotics and Automation Letters (RA-L)
+&bull; IEEE Transactions on Mobile Computing (TMC)
 </p>
 
 <p><strong>Conference Reviewer</strong><br>
