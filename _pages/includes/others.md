@@ -39,7 +39,7 @@
 # 👨‍🔧 Academic Services
 
 <p><strong>Journal Reviewer</strong><br>
-&bull; IEEE Robotics and Automation Letters (RA-L)
+&bull; IEEE Robotics and Automation Letters (RA-L)<br>
 &bull; IEEE Transactions on Mobile Computing (TMC)
 </p>
 
