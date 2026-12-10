@@ -6,7 +6,7 @@
 <div class="paper-text">
 <p> 📄
   <strong>Degradation-Aware Spectral LoRA for Cross-Weather Grounded Object Detection</strong><br>
-  <strong>Benwu Wang*, Zihang Wang</strong>*, Rui Feng, Wenkai Zhu, Weiming Hu, Dong Kong#.<br>
+  Benwu Wang*, <strong>Zihang Wang</strong>*, Rui Feng, Wenkai Zhu, Weiming Hu, Dong Kong#.<br>
   <em>IEEE Signal Processing Letters (SPL)</em>
 </p>
   
