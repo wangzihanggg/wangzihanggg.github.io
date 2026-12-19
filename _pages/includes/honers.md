@@ -3,6 +3,16 @@
 
 # 🎖 Honors and Awards
 - <p style="margin: 0; line-height: 1.2;">
+  2026.12 <strong>The 5th International Conference on Cognitive and Intelligent Technology (ICCIT 2026) - Best Paper Award</strong><br>
+  <span style="font-size: 90%;">IEEE, Nanjing University of Information Science and Technology (NUIST)</span>
+  </p>
+  
+- <p style="margin: 0; line-height: 1.2;">
+  2026.12 <strong>RoboWorld Challenge 2026 - 5th Place, SafeDrive-VLA Track</strong><br>
+  <span style="font-size: 90%;">RoboWorld 2026 Organizing Team, in association with the RoboPAD Workshop at NeurIPS 2026</span>
+  </p>
+
+- <p style="margin: 0; line-height: 1.2;">
   2026.10 <strong>IROS 2026 Indoor Exploration Challenge - 4th Place, Single-Agent Track</strong><br>
   <span style="font-size: 90%;">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026), Workshop and Competition on Intelligent Information Gathering for Single and Multi-Robot Systems</span>
   </p>
