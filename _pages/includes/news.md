@@ -41,6 +41,7 @@
 
 <div class="news-container">
   <ul>
+    <li>2026.12: &nbsp;🎉🎉 One paper is selected as Best Paper Award of IEEE ICCIT 2026.</li>
     <li>2026.12: &nbsp;🎉🎉 One paper is accepted by IEEE SPL.</li>
     <li>2026.10: &nbsp;🎉🎉 One paper is accepted by IEEE TCSVT.</li>
     <li>2026.10: &nbsp;🎉🎉 One paper is accepted by IEEE IoTJ.</li>
